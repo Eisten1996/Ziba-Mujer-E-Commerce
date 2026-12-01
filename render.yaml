@@ -1,0 +1,30 @@
+# =============================================================================
+# Render Blueprint — backend de Zibá Mujer (Quarkus en Docker, plan gratuito)
+# En Render: New > Blueprint > este repositorio. Los valores marcados con
+# sync: false se piden al crear el servicio (credenciales de Neon).
+# =============================================================================
+services:
+  - type: web
+    name: ziba-api
+    runtime: docker
+    plan: free
+    # Misma región que la base de datos en Neon (AWS us-east-2, Ohio)
+    region: ohio
+    branch: main
+    rootDir: ziba-backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /q/health
+    envVars:
+      # Neon: jdbc:postgresql://<host sin -pooler>/<base>?sslmode=require (sin usuario ni contraseña en la URL)
+      - key: QUARKUS_DATASOURCE_JDBC_URL
+        sync: false
+      - key: QUARKUS_DATASOURCE_USERNAME
+        sync: false
+      - key: QUARKUS_DATASOURCE_PASSWORD
+        sync: false
+      # Contraseña del usuario admin del panel; Render la genera
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      # Orígenes permitidos por CORS, separados por comas
+      - key: CORS_ORIGINS
+        value: https://ziba-mujer-e-commerce.pages.dev

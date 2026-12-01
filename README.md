@@ -33,7 +33,7 @@ cd ziba-frontend && npm install && npx ng serve   # http://localhost:4200
 Panel: `http://localhost:4200/admin` — usuario `admin`, contraseña de desarrollo `ziba123`.
 Tests del backend: `cd ziba-backend && mvnw.cmd test`.
 
-## Pendiente antes de publicar
-- Número real de WhatsApp en `ziba-frontend/src/environments/*.ts` (hoy `51900000000`).
-- Cuenta real de TikTok: se cambia desde el panel (Live TikTok); por defecto `zibamujer`.
-- Producción: variables `QUARKUS_DATASOURCE_*`, `ADMIN_PASSWORD` y `CORS_ORIGINS`; `apiUrl` en `environment.prod.ts`.
+## Datos de la tienda
+- WhatsApp: `51967194628` (`ziba-frontend/src/environments/*.ts`).
+- TikTok: `@taylor.la.patrona5` (se cambia desde el panel, sección Live TikTok).
+- Despliegue: ver [DEPLOY.md](DEPLOY.md).
