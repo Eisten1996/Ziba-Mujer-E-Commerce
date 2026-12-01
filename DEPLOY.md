@@ -17,7 +17,7 @@ Direcciones finales:
 
 ## 0. Antes de publicar
 
-1. Poner el **WhatsApp real** de la tienda en `ziba-frontend/src/environments/environment.prod.ts` (`whatsappNumber`, formato `51` + 9 dígitos, sin `+`).
+1. WhatsApp de la tienda en `ziba-frontend/src/environments/environment.prod.ts` (`whatsappNumber`, formato `51` + 9 dígitos, sin `+`). Ya está puesto: `51967194628`.
 2. Llevar los cambios a `main` con una release: `release/v0.1.0` desde `develop` → PR a `main` → back-merge a `develop`.
 
 ## 1. Neon (base de datos)
@@ -72,7 +72,7 @@ Las rutas internas (`/producto/…`, `/en-vivo`, `/admin`) funcionan sin configu
 - La tienda muestra los productos con fotos.
 - Un pedido de prueba devuelve un código `ZB-AAAA-NNNN` y abre WhatsApp con el resumen.
 - En el panel (`/admin`, usuario `admin`, contraseña `ADMIN_PASSWORD`) el pedido aparece en **Órdenes**. Cancelarlo devuelve el stock.
-- En **Live TikTok**, poner la cuenta real de TikTok, iniciar el live y comprobar que la tienda muestra el aviso "Estamos EN VIVO".
+- En **Live TikTok** (cuenta `taylor.la.patrona5` ya configurada), iniciar el live y comprobar que la tienda muestra el aviso "Estamos EN VIVO".
 
 ## 5. Día a día
 

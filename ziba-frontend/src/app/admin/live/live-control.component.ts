@@ -175,7 +175,7 @@ export class LiveControlComponent {
 
   protected readonly liveForm = this.fb.group({
     title: [''],
-    tiktokUser: ['zibamujer', [Validators.required, Validators.pattern(/^[A-Za-z0-9_.]{2,24}$/)]],
+    tiktokUser: ['taylor.la.patrona5',[Validators.required, Validators.pattern(/^[A-Za-z0-9_.]{2,24}$/)]],
   });
 
   protected readonly orderForm = this.fb.group({

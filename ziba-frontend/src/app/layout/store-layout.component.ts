@@ -113,8 +113,8 @@ import { CartDrawerComponent } from './cart-drawer.component';
           <h2 class="font-display text-lg">Síguenos</h2>
           <ul class="mt-3 space-y-2">
             <li>
-              <a [href]="live.live()?.tiktokUrl ?? 'https://www.tiktok.com'" target="_blank" rel="noopener" class="text-ziba-800 underline-offset-4 hover:underline">
-                TikTok &#64;{{ live.live()?.tiktokUser ?? 'zibamujer' }}
+              <a [href]="'https://www.tiktok.com/@' + (live.live()?.tiktokUser ?? 'taylor.la.patrona5')" target="_blank" rel="noopener" class="text-ziba-800 underline-offset-4 hover:underline">
+                TikTok &#64;{{ live.live()?.tiktokUser ?? 'taylor.la.patrona5' }}
               </a>
             </li>
             <li>
