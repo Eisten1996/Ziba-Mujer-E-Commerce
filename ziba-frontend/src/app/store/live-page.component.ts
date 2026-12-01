@@ -32,7 +32,7 @@ import { ProductCardComponent } from './product-card.component';
           <p class="mx-auto mt-3 max-w-xl text-ink-soft">
             Ahora no estamos en vivo. Síguenos en TikTok para enterarte del próximo live con lanzamientos y precios especiales.
           </p>
-          <a [href]="l?.tiktokUrl ?? 'https://www.tiktok.com'" target="_blank" rel="noopener" class="btn-primary mt-6">Seguir a &#64;{{ l?.tiktokUser ?? 'zibamujer' }}</a>
+          <a [href]="'https://www.tiktok.com/@' + (l?.tiktokUser ?? 'taylor.la.patrona5')" target="_blank" rel="noopener" class="btn-primary mt-6">Seguir a &#64;{{ l?.tiktokUser ?? 'taylor.la.patrona5' }}</a>
         }
       </div>
     </section>
