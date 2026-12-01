@@ -1,0 +1,5 @@
+# Solo se necesitan pom.xml y src/ para compilar dentro de la imagen
+*
+!pom.xml
+!src/
+src/test/

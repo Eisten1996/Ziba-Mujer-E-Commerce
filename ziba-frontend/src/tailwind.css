@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+/*
+ * Identidad Zibá Mujer, tomada del logo y del catálogo por unidad:
+ *  - rosa acuarela de la portada (#f8d0dc / #f4b1c8) y rosa de los títulos (#f08fb3)
+ *  - carbón del logotipo (#2b2627)
+ * Contraste AA: sobre fondos claros usar ziba-700 o más oscuro para texto;
+ * el texto blanco solo va sobre ziba-700/800 o ink.
+ */
+@theme {
+  --color-ziba-50: #fdf4f7;
+  --color-ziba-100: #fbe6ee;
+  --color-ziba-200: #f8d0de;
+  --color-ziba-300: #f4b1c8;
+  --color-ziba-400: #f08fb3;
+  --color-ziba-500: #e46c9a;
+  --color-ziba-600: #c94f80;
+  --color-ziba-700: #a83c68;
+  --color-ziba-800: #883256;
+  --color-ziba-900: #5c2440;
+
+  --color-ink: #2b2627;
+  --color-ink-soft: #5e5557;
+  --color-cream: #fffaf8;
+  --color-live: #fe2c55;
+
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Marcellus", "Cormorant Garamond", Georgia, serif;
+  --font-script: "Great Vibes", cursive;
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ziba-700);
+    outline-offset: 2px;
+  }
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-50;
+}
+@utility btn-primary {
+  @apply btn bg-ink text-white hover:bg-ziba-800;
+}
+@utility btn-pink {
+  @apply btn bg-ziba-700 text-white hover:bg-ziba-800;
+}
+@utility btn-outline {
+  @apply btn border border-ink/20 bg-white text-ink hover:border-ziba-700 hover:text-ziba-800;
+}
+@utility field {
+  @apply w-full rounded-xl border border-ink/15 bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-ink-soft/60 focus:border-ziba-600 focus:ring-2 focus:ring-ziba-200 focus:outline-none;
+}
+@utility label {
+  @apply mb-1 block text-sm font-medium text-ink;
+}
+@utility field-error {
+  @apply mt-1 text-xs font-medium text-red-700;
+}
+@utility card {
+  @apply rounded-2xl border border-ink/8 bg-white shadow-[0_1px_2px_rgba(43,38,39,0.04)];
+}
+@utility watercolor {
+  background:
+    radial-gradient(60% 55% at 30% 35%, rgb(248 208 222 / 0.85), transparent 70%),
+    radial-gradient(45% 50% at 72% 60%, rgb(244 177 200 / 0.55), transparent 70%),
+    radial-gradient(40% 40% at 55% 20%, rgb(251 230 238 / 0.9), transparent 70%),
+    var(--color-cream);
+}
+
+@keyframes live-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.8); }
+}
+.live-dot {
+  animation: live-pulse 1.4s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .live-dot { animation: none; }
+}

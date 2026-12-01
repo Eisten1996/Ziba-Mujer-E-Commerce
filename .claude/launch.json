@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "ziba-backend",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "cd /d D:\\Aprendizaje\\ZIBA\\ziba-backend && .\\mvnw.cmd quarkus:dev -Dquarkus.console.enabled=false"],
+      "port": 8080
+    },
+    {
+      "name": "ziba-frontend",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "cd /d D:\\Aprendizaje\\ZIBA\\ziba-frontend && npx ng serve --port 4200"],
+      "port": 4200
+    }
+  ]
+}
