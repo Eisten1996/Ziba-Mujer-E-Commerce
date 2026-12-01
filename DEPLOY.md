@@ -11,7 +11,7 @@ Producción se despliega desde la rama **`main`** (git-flow: `release/*` → `ma
 Direcciones finales:
 - Tienda: `https://ziba-mujer-e-commerce.pages.dev`
 - Panel: `https://ziba-mujer-e-commerce.pages.dev/admin`
-- API: `https://ziba-api.onrender.com`
+- API: `https://ziba-api-tqpo.onrender.com`
 
 ---
 
@@ -44,7 +44,7 @@ No hace falta crear tablas: al arrancar, el backend aplica `db/migration/` (esqu
    | `QUARKUS_DATASOURCE_PASSWORD` | Contraseña de Neon |
 
    `ADMIN_PASSWORD` la genera Render (verla en *Environment*); `CORS_ORIGINS` ya viene con la dirección de la tienda.
-3. Esperar el primer build (~5–10 min). Comprobar `https://ziba-api.onrender.com/q/health` → `"status": "UP"` y `https://ziba-api.onrender.com/api/products` → lista de productos.
+3. Esperar el primer build (~5–10 min). Comprobar `https://ziba-api-tqpo.onrender.com/q/health` → `"status": "UP"` y `https://ziba-api-tqpo.onrender.com/api/products` → lista de productos.
 4. Si Render asigna otra dirección, actualizar `apiUrl` en `ziba-frontend/src/environments/environment.prod.ts`.
 
 > **El plan gratuito se duerme** tras ~15 min sin visitas y el primer acceso tarda ~30–60 s.
